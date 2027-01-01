@@ -9,7 +9,7 @@ use PrivateBin\I18n;
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="robots" content="noindex" />
 		<meta name="google" content="notranslate">
-		<title><?php echo I18n::_($NAME); ?></title>
+		<title>#!@-#&*%@</title>
 		<link type="text/css" rel="stylesheet" href="css/bootstrap5/bootstrap<?php echo I18n::isRtl() ? '.rtl' : ''; ?>-5.3.8.css" />
 		<link type="text/css" rel="stylesheet" href="css/bootstrap5/privatebin.css?<?php echo rawurlencode($VERSION); ?>" />
 <?php
@@ -520,7 +520,6 @@ endif;
 		<footer class="container-fluid mt-auto">
     <div class="row">
         <h5 class="col-md-5 col-xs-8">
-            <?php echo I18n::_($NAME); ?>
             <small>- 以不知为幸 -</small>
         </h5>
     </div>
