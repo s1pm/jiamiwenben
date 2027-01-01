@@ -12,6 +12,15 @@ use PrivateBin\I18n;
 		<title>#!@-#&*%@</title>
 		<link type="text/css" rel="stylesheet" href="css/bootstrap5/bootstrap<?php echo I18n::isRtl() ? '.rtl' : ''; ?>-5.3.8.css" />
 		<link type="text/css" rel="stylesheet" href="css/bootstrap5/privatebin.css?<?php echo rawurlencode($VERSION); ?>" />
+		<style>
+/* 隐藏新建、复制、Email、二维码按钮 */
+#newbutton,
+#clonebutton,
+#emaillink,
+#qrcodelink {
+    display: none !important;
+}
+</style>
 <?php
 if ($SYNTAXHIGHLIGHTING) :
 ?>
