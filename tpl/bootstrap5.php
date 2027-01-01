@@ -518,20 +518,13 @@ endif;
 			</section>
 		</main>
 		<footer class="container-fluid mt-auto">
-			<div class="row">
-				<h5 class="col-md-5 col-xs-8"><?php echo I18n::_($NAME); ?> <small>- <?php echo I18n::_('Because ignorance is bliss'); ?></small></h5>
-				<p class="col-md-1 col-xs-4 text-center"><?php echo $VERSION; ?></p>
-				<p id="aboutbox" class="col-md-6 col-xs-12">
-					<?php echo sprintf(
-                        I18n::_('%s is a minimalist, open source online pastebin where the server has zero knowledge of stored data. Data is encrypted/decrypted %sin the browser%s using 256 bits AES.',
-                            I18n::_($NAME),
-                            '%s', '%s'
-                        ),
-                        '<i>', '</i>'), ' ', $INFO, PHP_EOL;
-                    ?>
-				</p>
-			</div>
-		</footer>
+    <div class="row">
+        <h5 class="col-md-5 col-xs-8">
+            <?php echo I18n::_($NAME); ?>
+            <small>- 以不知为幸 -</small>
+        </h5>
+    </div>
+</footer>
 		<div id="serverdata" class="hidden" aria-hidden="true">
 			<div id="templates">
 				<article id="commenttemplate" class="comment px-2 pb-3">
